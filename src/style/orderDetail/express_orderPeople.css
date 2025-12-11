@@ -1,0 +1,84 @@
+.info {
+  border-radius: 0.5rem;
+}
+.info .weight {
+  font-weight: 900;
+}
+.info .cell1 {
+  height: 5rem;
+  position: relative;
+  font-size: 0.8rem;
+}
+.info .cell1 .username span {
+  font-weight: 900;
+  font-size: 1rem;
+}
+.info .cell1 .task_no {
+  margin-top: 0.5rem;
+}
+.info .cell2 {
+  height: 5rem;
+  width: 100%;
+}
+.info .cell2 .warp {
+  display: flex;
+  align-items: center;
+}
+.info .cell2 .warp .text {
+  flex: 1;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #f2af49;
+  color: #fff;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+.info .cell2 .warp .text_da {
+  background-color: cadetblue;
+}
+.info .cell2 .warp .info {
+  margin-left: 1rem;
+  flex: 8;
+}
+.info .cell2 .warp .info .text_info {
+  font-size: 0.8rem;
+}
+.info .cell2 .warp .info .text_info span {
+  font-weight: 900;
+}
+.price span {
+  color: red;
+  font-size: 1rem;
+  font-weight: 900;
+}
+.img_warp {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 1rem;
+}
+.img_warp .title {
+  width: 21%;
+  font-size: 0.8rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.img_warp .img {
+  width: 79%;
+  display: flex;
+  flex-wrap: wrap;
+}
+.img_warp .img img {
+  width: 5rem;
+  height: 5rem;
+  margin-right: 1rem;
+  margin-bottom: 1rem;
+}
+::v-deep .van-cell {
+  height: auto;
+}

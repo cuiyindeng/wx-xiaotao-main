@@ -1,0 +1,125 @@
+.address {
+  box-sizing: border-box;
+  width: 100%;
+  height: 8rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+.address .send_type {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+}
+.address .select_address {
+  color: #ccc;
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+.address .address_text {
+  margin-top: -1.2rem;
+  font-size: 0.9rem;
+  height: 3rem;
+}
+.address .address_text .user_info span {
+  color: #000;
+}
+.address .address_text .text {
+  word-break: break-all;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.shop_info_warp {
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  margin: 1rem 0;
+}
+.shop_info_warp .type {
+  font-weight: 900;
+}
+.shop_info_warp .shop_info {
+  font-size: 0.8rem;
+  margin-top: 1rem;
+}
+.shop_info_warp .shop_info .warp {
+  display: flex;
+}
+.shop_info_warp .shop_info .warp .price_item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+.shop_info_warp .shop_info .warp .price_item .price {
+  font-weight: 900;
+}
+.shop_info_warp .shop_info .warp .price_item .price_text {
+  font-weight: 400;
+}
+.shop_info_warp .shop_info .warp .price_item span {
+  color: #ccc;
+  font-size: 0.75rem;
+}
+.shop_info_warp .shop_info .warp img {
+  width: 18%;
+  height: 3.5rem;
+}
+.shop_info_warp .shop_info .warp .shop_details {
+  width: 80%;
+  margin-left: 1rem;
+}
+.shop_info_warp .shop_info .warp .shop_details .specification {
+  color: #ccc;
+  margin: 0.5rem 0;
+}
+.shop_info_warp .shop_info .warp .shop_details .num_price {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.shop_info_warp .shop_info .warp .shop_details .num_price .num {
+  color: #ccc;
+}
+.shop_info_warp .shop_info .warp .shop_details .num_price .price {
+  font-size: 1rem;
+}
+.shop_info_warp .shop_info .price_item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+.shop_info_warp .shop_info .price_item .price {
+  font-weight: 900;
+}
+.shop_info_warp .shop_info .price_item .price_text {
+  font-weight: 400;
+}
+.shop_info_warp .shop_info .price_item span {
+  color: #ccc;
+  font-size: 0.75rem;
+}
+.shop_info_warp .shop_info .total_price {
+  text-align: right;
+  margin-bottom: 1rem;
+}
+.shop_info_warp .shop_info .total_price span {
+  color: #f1354a;
+  font-size: 1rem;
+  font-weight: 900;
+}
+.shop_info_warp .shop_info .shop_user {
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 3rem;
+}
+.shop_info_warp .shop_info .shop_user span {
+  font-size: 1rem;
+  margin-left: 0.5rem;
+}
